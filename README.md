@@ -10,11 +10,11 @@ paiements, authentification et intégration de modèles d'IA. Diplômé d'un Bac
 
 ### Stack
 
-**Langages** : TypeScript, JavaScript, SQL, C#, C++, Python
-**Front** : React 19, Next.js 16 (App Router), Tailwind CSS, shadcn/ui, PWA
-**Back** : Node.js, API REST, PostgreSQL (Supabase, RLS), SQLite, Redis (Upstash)
-**Intégrations** : Stripe, Clerk, Resend, Google APIs, Telegram, LLM (OpenAI, Groq, Mistral, Gemini, OpenRouter)
-**Qualité et outils** : Vitest, Zod, ESLint, Git, Vercel, Unity
+- **Langages** : TypeScript, JavaScript, SQL, C#, C++, Python
+- **Front** : React 19, Next.js 16 (App Router), Tailwind CSS, shadcn/ui, PWA
+- **Back** : Node.js, API REST, PostgreSQL (Supabase, RLS), SQLite, Redis (Upstash)
+- **Intégrations** : Stripe, Clerk, Resend, Google APIs, Telegram, LLM (OpenAI, Groq, Mistral, Gemini, OpenRouter)
+- **Qualité et outils** : Vitest, Zod, ESLint, Git, Vercel, Unity
 
 ### Projets à la une
 
